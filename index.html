@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MEGATEK Form</title>
+</head>
+<body>
+    <form>
+        <fieldset>
+            <!--Title of the form-->
+
+            <legend>Customer</legend>
+
+            <!--Name field -->
+
+            <label for = "Name"> Name* </label>
+            <input type="text" name = "Name" placeholder="i.e John">
+            <br>
+
+            <!--Email field-->
+            <label for = "Email"> Email* </label>
+            <input type = "email" name = "Email" placeholder="i.e john123@gmail.com">
+            <br>
+
+            <!--Investment field-->
+            <!--This part is a drop down list-->
+
+            <label for = "investment">Investment</label>
+            <select id="investment" name = "payment">
+                <option value = "short-term">short-term</option>
+                <option value = "mid-term">mid-term</option>
+                <option value = "long-term">long-term</option>
+            </select>
+            <br>
+
+            <!--Date joined-->
+            <label for = "Date joined">Date joined*</label>
+            <input type  = "date" >
+            <br>
+
+            <!--Active-->
+            <label for = "Active">Active</label>
+            <input type  = "radio" >
+
+            <br>
+            <input type ="submit">
+            <input type ="reset">
+
+        </fieldset>
+    </form>
+</body>
+</html>
